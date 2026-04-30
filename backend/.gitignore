@@ -1,0 +1,70 @@
+# ===========================
+# Spring Boot / Maven Backend
+# ===========================
+
+# Compiled output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper jar (downloaded on demand)
+.mvn/wrapper/maven-wrapper.jar
+
+# Sensitive config — do NOT push credentials
+# application.properties is tracked but passwords should be blank
+# Optionally exclude it entirely:
+# **/application.properties
+
+# Keep test source targets excluded
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ===========================
+# IDE / Editor
+# ===========================
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse / STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+### VS Code ###
+.vscode/
+
+# ===========================
+# Environment / Secrets
+# ===========================
+*.env
+.env
+.env.*
+secrets.properties

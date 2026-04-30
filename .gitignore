@@ -1,0 +1,54 @@
+﻿# ==============================
+# Root .gitignore
+# Hospital Web Application Repo
+# ==============================
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Environment / Secrets
+.env
+.env.*
+*.local
+secrets.properties
+
+# ===========================
+# Backend (Spring Boot / Maven)
+# ===========================
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/.idea/
+backend/*.iws
+backend/*.iml
+backend/*.ipr
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.springBeans
+backend/.sts4-cache
+backend/.vscode/
+backend/build/
+backend/.apt_generated
+backend/.factorypath
+
+# ===========================
+# Frontend (React / Vite)
+# ===========================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/build/
+frontend/.vscode/*
+frontend/.idea/
+frontend/*.suo
+frontend/*.ntvs*
+frontend/*.njsproj
+frontend/*.sln
+frontend/*.sw?
+frontend/*.tsbuildinfo
